@@ -373,14 +373,14 @@ export const products: Product[] = [
     featured: false,
   },
 
-  // 6. Thali, Plate, Cup and Saucer Stand
+  // 6. Thali, Plate, Cup Saucer Stand
   {
     slug: "thali-stand",
-    name: "Thali, Plate, Cup and Saucer Stand",
+    name: "Thali, Plate, Cup Saucer Stand",
     title: "Kitchen Cabinet Organising Inserts",
     category: "Kitchen Storage",
     image: thaliStandImage,
-    imageAlt: "Thali, plate, cup and saucer stand inserts for kitchen cabinets",
+    imageAlt: "Thali, plate, cup saucer stand inserts for kitchen cabinets",
     cardSummary:
       "Stand inserts for thalis, plates, cups and saucers in 18, 20, 22 and 24 inch sizes.",
     description:
